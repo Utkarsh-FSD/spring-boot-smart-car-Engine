@@ -13,6 +13,12 @@ The application wires an `Engine` bean into a `Car` component (`Smart-CAR`) and 
 - **Build Tool:** Maven
 - **Dependencies:** `spring-boot-starter`, `spring-boot-starter-test`
 
+## How to Run
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/Utkarsh-FSD/spring-boot-smart-car-Engine.git](https://github.com/Utkarsh-FSD/spring-boot-smart-car-Engine.git)
+
+   
 ## 📂 Project Structure
 ```text
 springboot02/
